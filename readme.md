@@ -5,7 +5,7 @@ and packages published to the [instructure.ai npm organization](https://www.npmj
 
 ## Development requirements
 
-Use Node **26.12.1** (pinned in [.node-version](./.node-version)) and pnpm
+Use Node **26.15.1** (pinned in [.node-version](./.node-version)) and pnpm
 **12.15.0** (pinned in [package.json](./package.json)). Vite+ **1.4.0** provides
 Vite, Vitest, Oxc, library packaging, script execution, and workspace tasks.
 The [pnpm workspace catalog](./pnpm-workspace.yaml) keeps the bundled tools and
